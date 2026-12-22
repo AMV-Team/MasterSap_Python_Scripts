@@ -86,7 +86,7 @@ for x in x_plate:
 
 
 # Platea in piastre di spessore 50 cm.
-MS.ActivateGroup(1)
+MS.ActivateGroup(1, 'PIASTRA')
 for ix in range(len(x_plate) - 1):
     for iy in range(len(y_plate) - 1):
         n1 = get_node(x_plate[ix], y_plate[iy], 0.0)
@@ -98,7 +98,7 @@ for ix in range(len(x_plate) - 1):
 
 
 # Colonne piano 1 in calcestruzzo: da z = 0 a z = 350 cm.
-MS.ActivateGroup(1)
+MS.ActivateGroup(1, 'TRAVE')
 for x in x_cols:
     for y in y_cols:
         n1 = get_node(x, y, 0.0)
@@ -108,7 +108,7 @@ for x in x_cols:
 
 
 # Travi piano 1 in calcestruzzo al livello z = 350 cm.
-MS.ActivateGroup(2)
+MS.ActivateGroup(2, 'TRAVE')
 for y in y_cols:
     for ix in range(len(x_cols) - 1):
         n1 = get_node(x_cols[ix], y, 350.0)
@@ -124,7 +124,7 @@ for x in x_cols:
 
 
 # Colonne piano 2 in calcestruzzo: da z = 350 a z = 700 cm.
-MS.ActivateGroup(3)
+MS.ActivateGroup(3, 'TRAVE')
 for x in x_cols:
     for y in y_cols:
         n1 = get_node(x, y, 350.0)
@@ -134,7 +134,7 @@ for x in x_cols:
 
 
 # Travi piano 2 in calcestruzzo al livello z = 700 cm.
-MS.ActivateGroup(4)
+MS.ActivateGroup(4, 'TRAVE')
 for y in y_cols:
     for ix in range(len(x_cols) - 1):
         n1 = get_node(x_cols[ix], y, 700.0)
@@ -150,7 +150,7 @@ for x in x_cols:
 
 
 # Colonne piano 3 in acciaio HEA: da z = 700 a z = 1050 cm.
-MS.ActivateGroup(5)
+MS.ActivateGroup(5, 'TRAVE')
 for x in x_cols:
     for y in y_cols:
         n1 = get_node(x, y, 700.0)
@@ -160,7 +160,7 @@ for x in x_cols:
 
 
 # Travi piano 3 in acciaio HEA al livello z = 1050 cm.
-MS.ActivateGroup(6)
+MS.ActivateGroup(6, 'TRAVE')
 for y in y_cols:
     for ix in range(len(x_cols) - 1):
         n1 = get_node(x_cols[ix], y, 1050.0)
